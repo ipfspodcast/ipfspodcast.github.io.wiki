@@ -10,4 +10,4 @@ Ernest Hancock -
 https://pirateswithoutborders.com/
 
 
-lbryproject.github.io
+https://lbryproject.github.io/
